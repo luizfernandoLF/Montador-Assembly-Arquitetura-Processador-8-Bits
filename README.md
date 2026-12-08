@@ -51,9 +51,9 @@ Na primeira passagem, o montador expande automaticamente pseudo-instruções par
 python montador_final.py entrada.asm saida.txt
 ```
 
-## Exemplo de entrada
-**entrada.asm**
-Assembly
+### Exemplo de Entrada (`entrada.asm`)
+
+```asm
 ; Inicializa registradores e realiza soma simples
 DATA R0, 15
 DATA R1, 0x0A
