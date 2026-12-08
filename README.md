@@ -61,8 +61,9 @@ ADD R0, R1
 OUT data R0
 HALT
 ```
-```
+
 ## Exemplo de Saída
+```
 **saida.txt**
 v3.0 hex words plain
 20
