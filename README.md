@@ -60,7 +60,8 @@ DATA R1, 0x0A
 ADD R0, R1
 OUT data R0
 HALT
-
+```
+```
 ## Exemplo de Saída
 **saida.txt**
 v3.0 hex words plain
@@ -72,4 +73,4 @@ v3.0 hex words plain
 78
 40
 06
-
+```
