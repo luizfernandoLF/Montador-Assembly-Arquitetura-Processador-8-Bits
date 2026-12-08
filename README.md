@@ -49,3 +49,27 @@ Na primeira passagem, o montador expande automaticamente pseudo-instruções par
 
 ```bash
 python montador_final.py entrada.asm saida.txt
+```
+
+## Exemplo de entrada
+**entrada.asm**
+Assembly
+; Inicializa registradores e realiza soma simples
+DATA R0, 15
+DATA R1, 0x0A
+ADD R0, R1
+OUT data R0
+HALT
+
+## Exemplo de Saída
+**saida.txt**
+v3.0 hex words plain
+20
+0f
+21
+0a
+84
+78
+40
+06
+
